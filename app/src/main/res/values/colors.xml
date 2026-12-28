@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0D1117</color>
+    <color name="surface_card">#161D27</color>
+    <color name="surface_content">#121821</color>
+    <color name="surface_border">#283446</color>
+    <color name="text_primary">#E6EDF3</color>
+    <color name="text_muted">#8B949E</color>
+    <color name="brand_primary">#3B82F6</color>
+    <color name="brand_secondary">#212A38</color>
+    <color name="status_green">#22C55E</color>
+    <color name="status_amber">#F59E0B</color>
+    <color name="status_red">#EF4444</color>
+</resources>
